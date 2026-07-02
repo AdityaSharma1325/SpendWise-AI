@@ -8,7 +8,7 @@ Users can upload transaction data as a CSV file, and the system automatically ca
 
 The application transforms raw financial data into meaningful insights that help users make smarter financial decisions.
 
-Live Demo Link: YOUR_DEPLOYMENT_LINK_HERE
+Live Demo Link:https://spendwise-ai-wmyvrwckhydugje9jheboh.streamlit.app/
 
 ---
 
@@ -256,7 +256,7 @@ This improves accuracy and provides meaningful financial guidance.
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_REPOSITORY_LINK
+git clone https://github.com/AdityaSharma1325/SpendWise-AI.git
 cd SpendWise-AI
 ```
 
@@ -297,7 +297,7 @@ streamlit run app.py
 ### 6. Open Browser
 
 ```text
-http://localhost:8501
+https://spendwise-ai-wmyvrwckhydugje9jheboh.streamlit.app/
 ```
 
 ---
